@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Bank Dashboard - HBank | devChallenges.io</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      *{
+        transition: all 300ms;
+      }
+      .nav-left div div p, .nav-left div, .nav-left div ul li, .nav-left ul li{
+        cursor: pointer;
+      }
+      .nav-left div div p:hover, .nav-left div div span:hover, .nav-left ul li:hover{
+        color: rgb(111, 107, 124);
+      }
+    </style>
+    
+  </head>
+  <body class="h-screen bg-[#262833]">
+    <!-- header -->
+    <header class="py-5 px-6 border-b-2 border-b-[#43454d] flex justify-between items-center">
+      <div class="">
+        <img src="./hbank-logo.svg" alt="logo">
+      </div>
+      <div class="flex gap-3 items-center">
+        <img src="./avatar.png" alt="avatar">
+        <span class="text-white">Ethan Sutcliffe</span>
+      </div>
+    </header>
+
+    <main class="flex gap-6" >
+      <!-- --------------------------------------------menu--------------------------------------------- -->
+      <section class="nav-left p-2 w-9 md:min-w-[220px]  border-r-2 border-r-[#43454d] grid max-sm:gap-[80%] md:gap-[550px] lg:gap-[300px] justify-between md:p-6 pb-0">
+            <div class="text-white">
+              <div class="flex gap-[10px] mb-9">
+                  <img src="./House.svg" alt="Dashboard">
+                  <p class="max-sm:hidden">Dashboard</p>
+              </div>
+
+              <p class="max-sm:hidden text-[#6c727f] uppercase mb-6 text-[.8rem]">Analytics</p>
+              <div class="flex gap-[10px] mb-6">
+                  <img src="./show chart-1.svg" alt="" class="">
+                  <span class="max-sm:hidden">Performance</span>
+              </div>
+
+              <ul class="flex justify-between items-center mb-9">
+                  <li class="flex gap-[10px]">
+                  <img src="./Archery.svg" alt="Archery">
+                  <span class="max-sm:hidden ">Hotjar</span>
+                  </li>
+                  <li class="max-sm:hidden rounded-full h-fit text-[.5rem] text-center py-[2px] px-3 bg-[#a686c4]">New</li>
+              </ul>
+
+              <ul class="">
+                  <li class="max-sm:hidden text-[#6c727f] mt-9 mb-6 uppercase">Support</li>
+                  <li class="flex items-center justify-between gap-[10px] mb-5">
+                  <span class="flex gap-[10px]"><img src="./ticket.svg" alt="ticket">
+                      <span class="max-sm:hidden">Tickets</span></span>
+                  <span class="max-sm:hidden rounded-full h-fit text-[.5rem] py-[.25rem] px-[.5rem] bg-[#6c727f]">18</span>
+                  </li>
+                  <li class="flex gap-[10px] mb-5"><img src="./account.svg" alt=""> 
+                  <span class="max-sm:hidden">Agents</span></li>
+                  <li class="flex gap-[10px] mb-5"><img src="./users.svg" alt=""> 
+                  <span class="max-sm:hidden">Customers</span></li>
+              </ul>
+
+              <ul class="leading-9">
+                  <li class="max-sm:hidden text-[#6c727f] mt-9 mb-6">SHOP</li>
+                  <li class="mb-5 flex gap-[10px]">
+                  <img src="./shop.svg" alt=""> 
+                  <span class="max-sm:hidden">Products</span></li>
+                  <li class="mb-5 flex gap-[10px]">
+                  <img src="./basket.svg" alt=""> 
+                  <span class="max-sm:hidden">Orders</span></li>
+                  <li class="mb-5 flex gap-[10px]">
+                  <img src="./chat info.svg" alt=""> 
+                  <span class="max-sm:hidden">Reports</span></li>
+              </ul>
+            </div>
+
+            <ul class=" text-white">
+                <li class="mb-5 flex gap-[10px]"><img src="./Setting.svg" alt="">
+                    <span class="max-sm:hidden">Settings</span> </li>
+                <li class="flex gap-[10px]"><img src="./Logout.svg" alt=""> 
+                <span class="max-sm:hidden">Logout</span></li>
+            </ul>
+        </section>
+
+        <!------------------------------------------------------------- ALL CARDS HERE!!! ------------------------------------------------------------->
+
+        <section class="max-sm:grid grid-rows-2 gap-[-20px] md:flex">
+            <!-------------------------------------------------- cards section -------------------------------------------------->
+
+            <section class="w-full md:my-6 p-6 md:mr-6 max-sm:mx-6 max-sm:relative left-[-25px] max-sm:mt-[-300px] lg:h-[960px] md:w-full rounded-[10px] border-2 border-[#43454d]">
+
+            <!--------card sumary-------->
+
+            <div class="">
+                <h6 class="my-6 text-[#fff]">Inventory Details</h6>
+                <div class="grid grid-cols-2    transition duration-300 hover:scale-[1.03]">
+                <div class="rounded-l-[10px] bg-[#e3ece6] p-6">
+                    <span class="max-sm:text-[.9rem] text-nowrap">Your balance</span>
+                    <h2 class="text-[1.2rem] md:text-2xl font-bold my-4">$25,330</h2>
+                    <span class="">3 cards</span>
+                </div>
+
+                <div class="rounded-r-[10px] flex items-end justify-end bg-[#73b06f]" style="background: #73b06f url(./background-decor.svg) no-repeat;">
+                    <div style="cursor: pointer;" class=" w-fit rounded-full bg-[#e3ece6] text-black mb-6 px-2 md:px-4 py-1 mx-3 md:m-6">
+                    <span class="">Details</span>➡️
+                    </div>
+                </div>
+                </div>
+            </div>
+
+          <!-------------------------------------------- cards -------------------------------------------->
+
+          <div class="flex justify-between gap-2 items-center text-[#fff] w-fit">
+            <h6 class="my-6">Inventory Details</h6>
+            <span class="rounded-full h-fit text-[.5rem] py-[.25rem] px-[.5rem] bg-[#6c727f]">2</span>
+          </div>
+
+          <section class="my-6 grid lg:grid-cols-2 gap-6 md:gap-5">
+
+            <!------------------------------------------- card 1 ------------------------------------------->
+
+            <div class="md:w-[400px] lg:w-full    transition duration-300 hover:scale-[1.03]">
+              <div class="p-6 rounded-t-[10px] bg-[#e4d6f3]">
+                <div class="flex justify-between items-center mb-4">
+                  <p class="">Shopping Card</p>
+                  <img src="./card.svg" alt="card">
+                </div>
+                  
+                  <div class="mb-[40px] flex justify-between">
+                    <p class="">NAME</p>
+                    <p class="">Exp 26/6</p>
+                  </div>
+                
+              </div>
+              <!-- card number and visa img -->
+              <div class="pt-6 px-6 rounded-b-[10px] bg-[#a686c4] flex justify-between">
+                <p class=" text-[1.25rem]">**** **** 0928</p>
+                <img src="./visa-logo.svg" alt="visa-logo">
+              </div>
+            </div>
+
+            <!-- card 2 -->
+
+            <div class="md:w-[400px] lg:w-full    transition duration-300 hover:scale-[1.03]">
+              <div class="p-6 rounded-t-[10px] bg-[#f5ddc8]">
+                <div class="flex justify-between items-center mb-4">
+                  <p class="">Shopping Card</p>
+                  <img src="./card.svg" alt="card">
+                </div>
+                  
+                  <div class="mb-[40px] flex justify-between">
+                    <p class="">NAME</p>
+                    <p class="">Exp 26/6</p>
+                  </div>
+                
+              </div>
+              <!-- card number and visa img -->
+              <div class="pt-6 px-6 rounded-b-[10px] bg-[#e9ae79] flex justify-between">
+                <p class=" text-[1.25rem]">**** **** 4486</p>
+                <img src="./visa-logo.svg" alt="visa-logo">
+              </div>
+            </div>
+
+            <!-- add card -->
+            <p class="md:w-[400px] h-[200px] content-center text-white text-center rounded-2xl border-[#43454d] border-dotted border-2 cursor-pointer">
+              <span class="text-2xl">+ </span>Add Card
+            </p>
+          </section>
+
+          <!----------------------------------------------------- footer ----------------------------------------------------->
+          <section class="mb-6 p-6 border-2 border-[#43454d] rounded-[10px] md:grid grid-cols-2 gap-9 lg:flex justify-between">
+
+            <!-- detail 1 -->
+            
+            <div class="flex gap-4">
+              <div class="my-1 w-[50px] content-center rounded-[10px] text-center bg-[#73b06f] pl-3"><img src="./show chart.svg" alt=""></div>
+              <div class="">
+                <span class="text-[#6c727f]">Earnings</span>
+                <h5 class="mt-1 text-2xl text-[#fff]">$12,341</h5>
+              </div>
+            </div>
+
+            <!-- detail 2 -->
+            <div class="flex gap-4 max-sm:my-6">
+              <div class="my-1 w-[50px] content-center rounded-[10px] text-center bg-[#a686c4] pl-3"><img src="./dollar coin.svg" alt=""></div>
+              <div class="">
+                <span class="text-[#6c727f]">Spendings</span>
+                <h5 class="mt-1 text-2xl text-[#fff]">$4,009</h5>
+              </div>
+            </div>
+
+            <!-- detail 3 -->
+            <div class="flex gap-4">
+              <div class="my-1 w-[50px] content-center rounded-[10px] text-center bg-[#e9ae79] pl-3"><img src="./aim.svg" alt=""></div>
+              <div class="">
+                <span class="text-[#6c727f]">Goals</span>
+                <h5 class="mt-1 text-2xl text-[#fff]">$8,098</h5>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <section class="md:border-l-2 border-l-[#43454d] md:px-6 col-start-1 row-start-1">
+
+          <!-- -----card details-------------- -->
+
+          <section class=" text-white rounded-[10px] border-2 border-[#43454d] max-sm:px-6 pl-6">
+            <div class="mt-14 ">
+              <p class="my-6">Card details</p>
+
+              <!-----------------------------------------card on the right----------------------------------------->
+              <div class=" md:relative md:rotate-[-90deg] mt-16 lg:ml-[-40px] mb-16 md:ml-[-60px]  md:my-20 rounded-2xl text-black bg-[#e3ece6] md:w-[350px]     transition duration-300 hover:scale-[1.03]">
+
+                <div class="p-6 rounded-t-[10px] text-[#000] bg-[#e3ece6]">
+                  <div class="flex justify-between items-center mb-4">
+                    <p class="">Shopping Card</p>
+                    <img src="./card.svg" alt="card">
+                  </div>
+                    
+                    <div class="mb-[40px] flex justify-between">
+                      <p class="">NAME</p>
+                      <p class="">Exp 26/6</p>
+                    </div>
+                  
+                </div>
+
+                <!-- card number and visa img -->
+
+                <div class="pt-6 px-6 rounded-b-[10px] bg-[#73b06f] flex justify-between">
+                  <p class=" text-[1.25rem]">**** **** 7800</p>
+                  <img src="./visa-logo.svg" alt="visa-logo">
+                </div>
+            </div>
+
+            <!-- sub details -->
+
+            <div class="text-[#bcc4bf] mt-6">
+                <p class="mb-2">Card number</p>
+                <p class="text-[#e3ece6] text-[1.25rem] mb-6">**** 1234 4567 7800</p>
+
+                <div class="flex gap-3">
+                  <ul class="">
+                    <li class="mb-2">Expire date</li>
+                    <li class="text-[#e3ece6]">08/28</li>
+                  </ul>
+
+                  <ul class="">
+                    <li class="mb-2">cvv</li>
+                    <li class="text-[#e3ece6]">08/28</li>
+                  </ul>
+
+                  <ul class="">
+                    <li class="mb-2">Level</li>
+                    <li class="text-[#e3ece6]">02</li>
+                  </ul>
+                </div>
+
+                <div class="">
+                <h5 class="my-6 text-[#e3ece6]">Spending limits</h5>
+
+                <p class="">Daily Transaction Limit</p>
+                <meter class="my-3 w-full md:w-[210px] rounded-[40%] overflow-hidden" value="4" max="10"></meter>
+                <p class="mb-6">$400 spent of $2000</p>
+              </div>
+            </div>
+          </section>
+        </section>
+      </section>
+      
+    </main>
+
+    <div class="mt-6 text-gray-500 font-bold text-center">
+      Coded by <a href="https://sparky-010.github.io/dev" class="text-blue-500">Ndembeze Kangmoh</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a>.
+    </div>
+</body>
+</html>
